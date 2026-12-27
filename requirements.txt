@@ -1,0 +1,4 @@
+# Third-party dependencies imported by hdr.py, utils.py, and timer.py
+matplotlib>=3.0.0
+numpy>=1.16.0
+opencv-python>=4.0.0
