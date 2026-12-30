@@ -1,8 +1,6 @@
 # VFX Project 1 - HDR Imaging
 
-## 0. Team Members
-* R07944007 林良翰
-* R07922100 楊力權
+> **Note:** Archived NTU Digital Visual Effects (VFX) course project (Spring 2019). Maintained for reference only.
 
 ## 1. Program Usage
 
@@ -41,7 +39,7 @@
 * Run
 
 ```
-python3 hdr.py [input_directory] --savedir [output_directorp]    
+python3 hdr.py [input_directory] --savedir [output_directory]
 ```
 ### 1.2. Advanced Usage
 
